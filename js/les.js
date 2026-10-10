@@ -138,7 +138,8 @@ function visKapittel(nr) {
 }
 
 /* Teksten er en liste med linjer. «## » gir mellomtittel, «- » gir punkt,
-   et objekt med kode-felt gir kodeblokk, resten blir avsnitt. */
+   et objekt med kode-felt gir kodeblokk, et objekt med figur-felt gir
+   illustrasjon, resten blir avsnitt. */
 function tegnBlokker(linjer) {
   const blokker = [];
   let punktliste = null;
@@ -147,6 +148,18 @@ function tegnBlokker(linjer) {
     if (typeof linje === "object" && linje.kode) {
       punktliste = null;
       blokker.push(lagKode(linje.kode));
+      continue;
+    }
+
+    if (typeof linje === "object" && linje.figur) {
+      punktliste = null;
+      blokker.push(lagFigur(linje.figur));
+      continue;
+    }
+
+    /* Ukjente blokktyper hoppes over i stedet for å stoppe hele siden. */
+    if (typeof linje !== "string") {
+      punktliste = null;
       continue;
     }
 
@@ -194,6 +207,27 @@ function lagKode(kode) {
   const innhold = document.createElement("code");
   innhold.textContent = kode;
   blokk.append(innhold);
+  return blokk;
+}
+
+/* SVG-en vises som et bilde (data-URL), ikke som innerHTML.
+   Da kjører aldri skript eller lenker inne i filen, og stilen
+   i figuren kan ikke lekke ut i resten av siden. */
+function lagFigur(figur) {
+  const blokk = document.createElement("figure");
+  blokk.className = "figur";
+
+  const bilde = document.createElement("img");
+  bilde.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(figur.svg);
+  bilde.alt = figur.tekst ?? "";
+  bilde.loading = "lazy";
+  blokk.append(bilde);
+
+  if (figur.tekst) {
+    const tekst = document.createElement("figcaption");
+    tekst.append(...tegnTekst(figur.tekst));
+    blokk.append(tekst);
+  }
   return blokk;
 }
 

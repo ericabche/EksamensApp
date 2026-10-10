@@ -458,6 +458,244 @@
       "forklaring": "Motivasjonene er å lagre, få tilgang til, håndtere ulike formater, behandle skalerbart og feiltolerant, og hente ut BI.\n\nKilde: Kap. 1, lysbilde 46."
     },
     {
+      "id": "co4033-k1-033",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilke to V-er legger Janev til de tre opprinnelige for å få sin 5V-modell?",
+      "alternativer": [
+        "Veracity og Value",
+        "Value og Visibility",
+        "Veracity og Validity",
+        "Volatility og Variability"
+      ],
+      "fasit": 2,
+      "forklaring": "Janevs tabell bygger lagvis: 3V, deretter 5V med Veracity og Validity, 7V med Volatility og Value, og 10V med Visualization, Vulnerability og Variability.\n\nKilde: Kap. 1, lysbilde 30."
+    },
+    {
+      "id": "co4033-k1-034",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken V er med i Demchenkos 5V-modell, men ikke i Janevs 5V-modell?",
+      "alternativer": [
+        "Value",
+        "Veracity",
+        "Validity",
+        "Variety"
+      ],
+      "fasit": 0,
+      "forklaring": "Demchenkos 5V er Volume, Velocity, Variety, Veracity og Value. Janevs 5V har Validity i stedet for Value; Value kommer først inn på 7V-nivået hos Janev.\n\nKilde: Kap. 1, lysbilde 27 og 30."
+    },
+    {
+      "id": "co4033-k1-035",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilke V-er legger Janev til når han går fra 5V til 7V?",
+      "alternativer": [
+        "Visualization og Vulnerability",
+        "Veracity og Validity",
+        "Visibility og Verdict",
+        "Volatility og Value"
+      ],
+      "fasit": 3,
+      "forklaring": "7V-nivået legger til Volatility (hvor lenge data er gyldige og tilgjengelige) og Value (nytten av de utvunne dataene for beslutninger).\n\nKilde: Kap. 1, lysbilde 30."
+    },
+    {
+      "id": "co4033-k1-036",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hva betyr «Venue» i SAP-figuren med 10 V-er?",
+      "alternativer": [
+        "Distribuerte, heterogene data fra flere plattformer",
+        "Stedet der dataene til slutt arkiveres",
+        "Hvor raskt data genereres",
+        "Datamodeller og semantikk som beskriver strukturen"
+      ],
+      "fasit": 0,
+      "forklaring": "Venue er «Distributed Heterogeneous Data from Multiple Platforms». Datamodeller og semantikk er Vocabulary, og hastighet er Velocity.\n\nKilde: Kap. 0, lysbilde 3."
+    },
+    {
+      "id": "co4033-k1-037",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken V i SAP-figuren beskriver forvirringen om hva big data betyr og hvilke verktøy som brukes?",
+      "alternativer": [
+        "Variability",
+        "Vocabulary",
+        "Vagueness",
+        "Veracity"
+      ],
+      "fasit": 2,
+      "forklaring": "Vagueness er «Confusion over Meaning of BigData and Tools used». Vocabulary er datamodeller og semantikk, Variability er skiftende atferd i datakilden.\n\nKilde: Kap. 0, lysbilde 3."
+    },
+    {
+      "id": "co4033-k1-038",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Omtrent hvor mye data genereres per sekund for hver internettbruker, ifølge lysbildet om datakilder?",
+      "alternativer": [
+        "1,7 kB",
+        "1,7 MB",
+        "17 MB",
+        "1,7 GB"
+      ],
+      "fasit": 1,
+      "forklaring": "Lysbildet sier «roughly 1.7 megabytes of data generated per second for every internet user in the world», basert på 40 ZB i 2020.\n\nKilde: Kap. 1, lysbilde 20."
+    },
+    {
+      "id": "co4033-k1-039",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvor lang tid ville det ta å laste ned alle data på internett, ifølge lysbildet?",
+      "alternativer": [
+        "Rundt 2,8 millioner år",
+        "Rundt 5000 år",
+        "Rundt 40 millioner år",
+        "Rundt 181 millioner år"
+      ],
+      "fasit": 3,
+      "forklaring": "Lysbildet sier rundt 181 millioner år. 2,8 millioner år er tiden internettbrukere til sammen var på nett i 2018.\n\nKilde: Kap. 1, lysbilde 20."
+    },
+    {
+      "id": "co4033-k1-040",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken typisk størrelse oppgir Buyyas tabell for en film (Full HD, 2 timer, MPEG-4)?",
+      "alternativer": [
+        "100–120 GB",
+        "1,6–2 GB",
+        "3,5–5,8 GB",
+        "1–5 TB"
+      ],
+      "fasit": 0,
+      "forklaring": "Tabellen: nettside 1,6–2 MB, e-bok 1–5 MB, sang 3,5–5,8 MB og film 100–120 GB.\n\nKilde: Kap. 1, lysbilde 22."
+    },
+    {
+      "id": "co4033-k1-041",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilket problem er IKKE blant de fem «issues» i Buyyas figur over motivasjoner for big data-analyse?",
+      "alternativer": [
+        "Data dør for tidlig (premature data death)",
+        "Det er svært dyrt å hente arkiverte data",
+        "Nye forretningsspørsmål som «what if»",
+        "Mangel på standardisert spørrespråk for NoSQL"
+      ],
+      "fasit": 3,
+      "forklaring": "De fem er: data dør for tidlig, dyr henting av arkiverte data, skalering når data flyttes til beregningen, svakt samsvar med forretningsspørsmålene og nye «what if»-spørsmål.\n\nKilde: Kap. 1, lysbilde 45."
+    },
+    {
+      "id": "co4033-k1-042",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvor i dataflyten oppstår skaleringsproblemet (issue 3) i Buyyas figur?",
+      "alternativer": [
+        "Når BI-rapporter vises i interaktive apper",
+        "Når data flyttes fra rålagringen til ETL-beregningen",
+        "Når data samles inn fra SCADA og RFID",
+        "Når kunnskapsbasen oppdateres"
+      ],
+      "fasit": 1,
+      "forklaring": "Issue 3 står ved «Moving data to compute», mellom lagringen av rådata og ETL-gridene. Det er grunnen til prinsippet om å flytte behandlingen til dataene.\n\nKilde: Kap. 1, lysbilde 45."
+    },
+    {
+      "id": "co4033-k1-043",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken er IKKE en av de tre gevinstene av big data-analyse i SAS-figuren?",
+      "alternativer": [
+        "Kostnadsreduksjon",
+        "Raskere og bedre beslutninger",
+        "Lavere krav til datakvalitet",
+        "Nye produkter og tjenester"
+      ],
+      "fasit": 2,
+      "forklaring": "SAS-figuren viser kostnadsreduksjon, raskere og bedre beslutninger, og nye produkter og tjenester.\n\nKilde: Kap. 0, lysbilde 4."
+    },
+    {
+      "id": "co4033-k1-044",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "I Demchenkos 5V-figur, hvilke underpunkter står under Veracity?",
+      "alternativer": [
+        "Trustworthiness, authenticity, origin, accountability",
+        "Hypothetical, correlations, events, statistical",
+        "Stream data, processes, real time, batches",
+        "Structured, semi-structured, unstructured, multi-factors"
+      ],
+      "fasit": 0,
+      "forklaring": "Under Veracity står troverdighet, autentisitet, opprinnelse og ansvarlighet. De andre listene hører til Value, Velocity og Variety.\n\nKilde: Kap. 1, lysbilde 27."
+    },
+    {
+      "id": "co4033-k1-045",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken av disse er IKKE blant de fem største datakildene i forelesningen?",
+      "alternativer": [
+        "IoT (maskingenererte sensordata)",
+        "Sky (offentlige, private og tredjeparts plattformer)",
+        "Papirarkiver i offentlig sektor",
+        "Web (offentlig tilgjengelige data)"
+      ],
+      "fasit": 2,
+      "forklaring": "De fem er media, sky, web, IoT og databaser.\n\nKilde: Kap. 1, lysbilde 19."
+    },
+    {
+      "id": "co4033-k1-046",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken av Buyyas sju definisjonstyper ser etter framsyn og nye «signal»-mønstre i datasettet?",
+      "alternativer": [
+        "Big data som anvendelse",
+        "Big data som mulighet",
+        "Big data som metafor",
+        "Big data som signaler"
+      ],
+      "fasit": 3,
+      "forklaring": "«Big Data as signals» fokuserer på timing og framsyn, mens «Big Data as application» ser etter etterpåklokskap (hindsight).\n\nKilde: Kap. 1, lysbilde 25."
+    },
+    {
+      "id": "co4033-k1-047",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilken definisjonstype kaller Buyya en av de mest kyniske?",
+      "alternativer": [
+        "Big data som et nytt navn på gamle ting",
+        "Big data som teknologi",
+        "Den opprinnelige 3V-definisjonen",
+        "Big data som signaler"
+      ],
+      "fasit": 0,
+      "forklaring": "«Big Data as new term for old stuff» betyr ny flaske for gammel vin: BI og datautvinning med ny etikett.\n\nKilde: Kap. 1, lysbilde 25."
+    },
+    {
+      "id": "co4033-k1-048",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hvilket spørsmål svarer inquisitive-analyse på i Sivarajah og medforfatteres rekke?",
+      "alternativer": [
+        "Hva skjedde?",
+        "Hvorfor skjer noe?",
+        "Hva kreves for å gjøre mer?",
+        "Hva bør gjøres nå?"
+      ],
+      "fasit": 1,
+      "forklaring": "Rekken er deskriptiv (hva skjedde), inquisitive (hvorfor), prediktiv (hva vil skje), preskriptiv («so what?» og «now what?») og pre-emptive (hva kreves for å gjøre mer?).\n\nKilde: Kap. 1, lysbilde 47."
+    },
+    {
+      "id": "co4033-k1-049",
+      "type": "flervalg",
+      "kapittel": 1,
+      "sporsmal": "Hva beskriver Volatility i Janevs tabell?",
+      "alternativer": [
+        "Sikkerhets- og personvernhensyn ved behandlingen",
+        "Skiftende betydning og støy i dataene",
+        "Hvor lenge data er gyldige og tilgjengelige, og rask gjenfinning",
+        "Hvor godt datasettet passer til formålet"
+      ],
+      "fasit": 2,
+      "forklaring": "Volatility er «temporal validity and fluency of the data, data currency and availability». Sikkerhet er Vulnerability, skiftende betydning er Variability og egnethet er Validity.\n\nKilde: Kap. 1, lysbilde 30."
+    },
+    {
       "id": "co4033-ny-001",
       "type": "flervalg",
       "kapittel": 1,
@@ -470,20 +708,6 @@
       ],
       "fasit": 1,
       "forklaring": "Volume gjelder mengde, velocity gjelder hastighet, og variety gjelder variasjon i data og formater."
-    },
-    {
-      "id": "co4033-ny-002",
-      "type": "flervalg",
-      "kapittel": 1,
-      "sporsmal": "Hvilket eksempel er semistrukturerte data?",
-      "alternativer": [
-        "En rå lydopptaksfil",
-        "Et bilde uten metadata",
-        "Et JSON-dokument med navngitte felt",
-        "En papirutskrift"
-      ],
-      "fasit": 2,
-      "forklaring": "JSON har struktur gjennom felt og nesting, men dokumenter trenger ikke følge det faste tabellskjemaet i en relasjonsdatabase."
     },
     {
       "id": "co4033-ls1-01",
@@ -526,6 +750,35 @@
         "Flytt behandlingen til dataene, ikke dataene til behandlingen"
       ],
       "modellsvar": "Sivarajah og medforfattere deler utfordringene i tre. Datautfordringene følger av dataenes egenskaper — volum, hastighet, variasjon, variabilitet, veracity, visualisering og verdi. De møtes med horisontal skalering over standardmaskiner og distribuerte systemer som HDFS og NoSQL. Prosessutfordringene oppstår under behandlingen: innsamling, rensing, integrasjon, analyse og tolkning. Her hjelper strukturerte prosesser som CRISP-DM, ETL/ELT-verktøy og distribuerte motorer som Spark, som flytter behandlingen til dataene. Forvaltningsutfordringene er personvern, sikkerhet, datastyring, deling, kostnader og eierskap, som krever retningslinjer, tilgangskontroll og anonymisering."
+    },
+    {
+      "id": "co4033-ls1-04",
+      "type": "langsvar",
+      "kapittel": 1,
+      "sporsmal": "Identifiser nøkkelord knyttet til big data, og forklar kort hvordan de henger sammen.",
+      "momenter": [
+        "Definisjonen: data tradisjonelle arkitekturer ikke håndterer effektivt",
+        "V-ene: Volume, Velocity, Variety og utvidelser som Veracity og Value",
+        "Datatyper: strukturert, semistrukturert, ustrukturert",
+        "Behandling: batch og strøm; skalering ut på standardmaskinvare",
+        "Teknologier: HDFS/Hadoop, NoSQL, Spark",
+        "Utfordringer: data, prosess, forvaltning; flytt behandlingen til dataene",
+        "Mål: analyse (deskriptiv → preskriptiv) som gir verdi og beslutninger"
+      ],
+      "modellsvar": "Kjernen er definisjonen: big data er datasamlinger som tradisjonelle dataarkitekturer ikke klarer å håndtere effektivt. Det skyldes V-ene: volum (mengden), velocity (hastigheten data kommer inn med) og variety (blandingen av strukturerte, semistrukturerte og ustrukturerte data), utvidet med blant annet veracity (kvalitet) og value (nytte). Disse egenskapene gir utfordringer for data, prosess og forvaltning. Svaret er distribuerte systemer som skalerer ut på standardmaskinvare, som HDFS og Hadoop, NoSQL-databaser og Spark, med batch- og strømbehandling og prinsippet om å flytte behandlingen til dataene. Målet er analyse, fra deskriptiv til preskriptiv, som gir innsikt, beslutninger og verdi."
+    },
+    {
+      "id": "co4033-ls1-05",
+      "type": "langsvar",
+      "kapittel": 1,
+      "sporsmal": "Presenter minst tre anvendelser av big data. Drøft hvilke egenskaper (V-er) og utfordringer som gjelder i hver av dem.",
+      "momenter": [
+        "Tre konkrete anvendelser fra ulike domener",
+        "Knytt hver til de V-ene som dominerer",
+        "Nevn minst én utfordring per anvendelse (data, prosess eller forvaltning)",
+        "Gjerne en løsning eller teknologi per utfordring"
+      ],
+      "modellsvar": "Flomsikker ruteplanlegging i Ho Chi Minh-byen kombinerer GPS, nedbør, tidevann og veidata. Velocity og variety dominerer, og veracity er en utfordring fordi sensorer gir støy; strømbehandling med tidsvinduer og rensing av data løser mye av det. Svindeldeteksjon i en bank må vurdere hver transaksjon på millisekunder: velocity og volume dominerer, og forvaltningsutfordringene er personvern og sikkerhet (vulnerability). Netthandel med anbefalinger samler klikk, kjøp, anmeldelser og bilder: volume og variety dominerer, og prosessutfordringen er å integrere og analysere data fra mange kilder. Felles for alle tre er at dataene ikke passer i én tradisjonell database, så de lagres distribuert og behandles der de ligger."
     },
     {
       "id": "co4033-k2-001",
@@ -1519,7 +1772,7 @@
         "Strøm kan bare håndtere tekst; batch trengs for numeriske verdier"
       ],
       "fasit": 0,
-      "forklaring": "Dette er gjesteforelesningens kontrolloppgave; fasiten der er B.\n\nKilde: Gjesteforelesning 8.–15.9, emne 6; kap. 1, lysbilde 15."
+      "forklaring": "Batch behandler et avgrenset datasett samlet, ofte med forsinkelse. Strømbehandling tar imot ubegrensede hendelser og behandler dem fortløpende. Oppgaven er hentet fra gjesteforelesningen; der står riktig svar som alternativ B, men rekkefølgen er en annen her.\n\nKilde: Gjesteforelesning 8.–15.9, emne 6; kap. 1, lysbilde 15."
     },
     {
       "id": "co4033-k2-072",
@@ -1592,6 +1845,258 @@
       "forklaring": "1024 / 128 = 8 blokker, og 8 × 3 = 24 replikaer. Tallene bygger på forelesningens standardverdier.\n\nKilde: Kap. 2, lysbilde 85 (egen utregning)."
     },
     {
+      "id": "co4033-k2-077",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilken analysetype hører PrefixSpan til i big data-analyseflyten?",
+      "alternativer": [
+        "Klynging",
+        "Tidsserieanalyse",
+        "Tekstanalyse",
+        "Mønsterutvinning"
+      ],
+      "fasit": 3,
+      "forklaring": "Mønsterutvinning (pattern mining) omfatter FP-Growth, assosiasjonsregler og PrefixSpan.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-078",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Kalman-filtre står under hvilken analysetype i analyseflyten?",
+      "alternativer": [
+        "Tidsserieanalyse",
+        "Regresjon",
+        "Dimensjonsreduksjon",
+        "Grafanalyse"
+      ],
+      "fasit": 0,
+      "forklaring": "Tidsserieanalyse omfatter Hidden Markov-modeller, Kalman-filtre, tids-frekvensmodeller og uteliggerdeteksjon.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-079",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvor hører PageRank hjemme i analyseflyten?",
+      "alternativer": [
+        "Anbefaling",
+        "Grafanalyse",
+        "Klassifikasjon",
+        "Tekstanalyse"
+      ],
+      "fasit": 1,
+      "forklaring": "Grafanalyse omfatter graph search, shortest path, PageRank, triangle counting og connected components.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-080",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilken av disse er IKKE et databehandlingsmønster i analyseflyten?",
+      "alternativer": [
+        "MapReduce",
+        "Bulk Synchronous Parallel (BSP)",
+        "Two-phase commit",
+        "Minnebasert behandling (in-memory)"
+      ],
+      "fasit": 2,
+      "forklaring": "De fire mønstrene er MapReduce, strømbehandling, minnebasert behandling og BSP. Two-phase commit er en transaksjonsmetode.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-081",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilke tre analysemoduser viser analyseflyten?",
+      "alternativer": [
+        "Deskriptiv, prediktiv, preskriptiv",
+        "Batch, sanntid og interaktiv",
+        "Statisk, dynamisk og interaktiv",
+        "Lokal, distribuert og sky"
+      ],
+      "fasit": 1,
+      "forklaring": "Analysemodusene er batch, sanntid og interaktiv. Statisk, dynamisk og interaktiv er visualiseringstypene.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-082",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "I DynamoDB-tabellen Forum_Thread er Forum hash key. Hva er Subject?",
+      "alternativer": [
+        "Sekundærindeks",
+        "Partisjonsnøkkel",
+        "Fremmednøkkel",
+        "Range key"
+      ],
+      "fasit": 3,
+      "forklaring": "Forum er hash key (partisjonsnøkkel) og Subject er range key (sorteringsnøkkel). Sammen identifiserer de en post.\n\nKilde: Kap. 2, lysbilde 65."
+    },
+    {
+      "id": "co4033-k2-083",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Forum S3 har postene med Subject «abc», «acd» og «cbd». Hva returnerer Query(Forum=\"S3\", Subject > \"ac\")?",
+      "alternativer": [
+        "Bare «abc»",
+        "«acd» og «cbd»",
+        "Alle tre",
+        "Ingen, Query krever hele nøkkelen"
+      ],
+      "fasit": 1,
+      "forklaring": "Query henter alle poster i én partisjon der range key oppfyller vilkåret. «abc» < «ac» alfabetisk, mens «acd» og «cbd» er større. GetItem er operasjonen som krever hele nøkkelen.\n\nKilde: Kap. 2, lysbilde 65."
+    },
+    {
+      "id": "co4033-k2-084",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hva er galt i Neo4J-koden på lysbildet?",
+      "alternativer": [
+        "n2 opprettes aldri",
+        "Relasjonen går fra n2 til n1",
+        "Marys alder og jobb settes på n1 i stedet for n2",
+        "Transaksjonen blir aldri committet"
+      ],
+      "fasit": 2,
+      "forklaring": "Linjene n1.setProperty(\"age\", 29) og n1.setProperty(\"job\", \"engineer\") skulle stått på n2. Slik koden står, overskriver den Bobs alder og gjør Bob til ingeniør, mens figuren viser Mary som 29 år og ingeniør.\n\nKilde: Kap. 2, lysbilde 72."
+    },
+    {
+      "id": "co4033-k2-085",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilken Google-artikkel ligger bak både BigQuery og Apache Drill på Googles tidslinje?",
+      "alternativer": [
+        "Dremel",
+        "BigTable",
+        "MillWheel",
+        "FlumeJava"
+      ],
+      "fasit": 0,
+      "forklaring": "Dremel (2006–2008 på tidslinjen) førte til skyproduktet BigQuery og åpen kildekode-prosjektet Apache Drill. BigTable førte til HBase og Cloud Bigtable.\n\nKilde: Kap. 2, lysbilde 77."
+    },
+    {
+      "id": "co4033-k2-086",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilket prosjekt ble integrert i Apache Mahout i 2008, ifølge Buyyas figur?",
+      "alternativer": [
+        "Lucene",
+        "Nutch",
+        "Taste",
+        "Pig"
+      ],
+      "fasit": 2,
+      "forklaring": "Taste-prosjektet (2007) ble integrert i Mahout (2008). Mahout tilbyr anbefaling (collaborative filtering), klynging og klassifikasjon.\n\nKilde: Kap. 2, lysbilde 81."
+    },
+    {
+      "id": "co4033-k2-087",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilket selskap videreutviklet Hadoop fra 2006, ifølge Buyyas tidslinje?",
+      "alternativer": [
+        "Cloudera",
+        "Yahoo",
+        "Google",
+        "Facebook"
+      ],
+      "fasit": 1,
+      "forklaring": "«Yahoo made further development of Hadoop 2006». Cloudera kom inn i 2009.\n\nKilde: Kap. 2, lysbilde 78."
+    },
+    {
+      "id": "co4033-k2-088",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvordan beskriver Buyyas figur over Hadoop-kjernen Reduce?",
+      "alternativer": [
+        "Distribute, aggregate and collaboration",
+        "A batch query processor",
+        "Self-healing shared storage",
+        "Parallel processing"
+      ],
+      "fasit": 3,
+      "forklaring": "Figuren sier «Map = Distribute, aggregate and collaboration», «Reduce = Parallel processing» og «MapReduce = A batch query processor». Formuleringen er uvanlig, men det er lysbildets ord.\n\nKilde: Kap. 2, lysbilde 80."
+    },
+    {
+      "id": "co4033-k2-089",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvem sender «block write completed» til NameNode når en blokk skrives i HDFS?",
+      "alternativer": [
+        "Hver DataNode i pipelinen",
+        "Bare den siste DataNoden",
+        "Klienten, etter hver blokk",
+        "Secondary NameNode"
+      ],
+      "fasit": 0,
+      "forklaring": "I skriveflyten (A–C) melder hver DataNode til NameNode at blokken er skrevet. Kvitteringene (ack) går i tillegg bakover i pipelinen til klienten.\n\nKilde: Kap. 2, lysbilde 89."
+    },
+    {
+      "id": "co4033-k2-090",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilket kontrollspørsmål stilles etter Model planning i Data Analytics Lifecycle?",
+      "alternativer": [
+        "Har jeg nok data av god kvalitet til å begynne å bygge modellen?",
+        "Er modellen robust nok?",
+        "Har jeg nok informasjon til en analyseplan?",
+        "Har jeg en god idé om hvilken modelltype jeg skal prøve, og kan jeg forbedre analyseplanen?"
+      ],
+      "fasit": 3,
+      "forklaring": "Etter Discovery: nok informasjon til en analyseplan? Etter Data preparation: nok data av god kvalitet? Etter Model planning: god idé om modelltype? Etter Model building: robust nok?\n\nKilde: Kap. 2, lysbilde 16."
+    },
+    {
+      "id": "co4033-k2-091",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hva er en fordel med referanser framfor innbygging (embedding) i MongoDB?",
+      "alternativer": [
+        "Hele prosjektet kan leses med ett oppslag",
+        "Data som brukes flere steder, dupliseres ikke",
+        "Operasjonen blir automatisk atomisk",
+        "Dokumentene lagres som ren JSON"
+      ],
+      "fasit": 1,
+      "forklaring": "Med referanser lagres hver arbeider én gang og pekes til via ID. Innbygging gir raskere lesing av helheten, men dupliserer data.\n\nKilde: Kap. 2, lysbilde 70."
+    },
+    {
+      "id": "co4033-k2-092",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hva brukes two-phase commit til i MongoDB-lysbildene?",
+      "alternativer": [
+        "Atomisitet og konsistens i transaksjoner over flere dokumenter",
+        "Replikering fra primær- til sekundærnoder",
+        "Sharding av samlinger",
+        "Indeksering med B-trær"
+      ],
+      "fasit": 0,
+      "forklaring": "Operasjoner på ett dokument er atomiske av seg selv. For flerdokumenttransaksjoner beskriver lysbildet two-phase commit.\n\nKilde: Kap. 2, lysbilde 71."
+    },
+    {
+      "id": "co4033-k2-093",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilken av disse er IKKE en metode for datainnsamling i analyseflyten?",
+      "alternativer": [
+        "Publish-subscribe",
+        "Source-sink",
+        "Køer (queues)",
+        "PageRank"
+      ],
+      "fasit": 3,
+      "forklaring": "Innsamlingsmetodene er publish-subscribe, source-sink, SQL, køer og egne koblinger. PageRank er en grafalgoritme.\n\nKilde: Kap. 2, lysbilde 25."
+    },
+    {
+      "id": "co4033-k2-094",
+      "type": "flervalg",
+      "kapittel": 2,
+      "sporsmal": "Hvilken akse er IKKE blant de seks for å vurdere databasers kompleksitet?",
+      "alternativer": [
+        "Struktur (enkle mot komplekse data)",
+        "Brukermiljø (én mot mange brukere)",
+        "Lisens (åpen mot proprietær)",
+        "Teknologi (tradisjonell mot moderne)"
+      ],
+      "fasit": 2,
+      "forklaring": "De seks aksene er struktur, behandling, skalerbarhet, brukermiljø, utvikling og teknologi.\n\nKilde: Kap. 2, lysbilde 54–55."
+    },
+    {
       "id": "co4033-ny-003",
       "type": "flervalg",
       "kapittel": 2,
@@ -1618,33 +2123,6 @@
       ],
       "fasit": 0,
       "forklaring": "Data hentes fra kildene, omformes eller renses, og lastes så til målsystemet."
-    },
-    {
-      "id": "co4033-ny-008",
-      "type": "flervalg",
-      "kapittel": 2,
-      "sporsmal": "Hva er hovedforskjellen på batch- og strømbehandling?",
-      "alternativer": [
-        "Batch behandler avgrensede datasett; strømbehandling håndterer løpende hendelser",
-        "Batch kan ikke behandle tall",
-        "Strømbehandling krever alltid at alle data er lagret først",
-        "De betyr nøyaktig det samme"
-      ],
-      "fasit": 0,
-      "forklaring": "Batch kjører på en avgrenset samling. Strømbehandling arbeider med data etter hvert som de kommer, ofte gjennom tidsvinduer."
-    },
-    {
-      "id": "co4033-ny-012",
-      "type": "langsvar",
-      "kapittel": 2,
-      "sporsmal": "Hva er datalekkasje ved evaluering av en prediksjonsmodell, og hvordan unngår du det?",
-      "momenter": [
-        "Informasjon utenfra treningsgrunnlaget påvirker trening",
-        "Testdata skal holdes adskilt",
-        "Tilpass skalering og imputering kun på treningsdata",
-        "Ved tidsdata må delingen respektere tid"
-      ],
-      "modellsvar": "Datalekkasje oppstår når modellen får informasjon som ikke ville vært tilgjengelig ved reell prediksjon, for eksempel fra testsettet eller fremtiden. Del data før du tilpasser forbehandling, og lær skaleringsparametere og erstatningsverdier bare fra treningssettet. Bruk deretter de samme parameterne på testsettet. Ved tidsserier bør evalueringen bruke senere observasjoner enn treningen."
     },
     {
       "id": "co4033-ls2-01",
@@ -1702,6 +2180,46 @@
         "NewSQL eller datavarehus/lakehouse når konsistens og SQL trengs"
       ],
       "modellsvar": "HDFS passer for svært store filer som skrives én gang og leses mange ganger i batch, som mange år med trafikklogger. MongoDB passer for semistrukturerte data med varierende felt, som produktkataloger eller brukerprofiler, og skalerer horisontalt med sharding. HBase og Cassandra passer for enorme tabeller med høy skrivehastighet, som sensortidsserier. Neo4J passer når relasjonene er viktigst, som anbefalinger i et sosialt nettverk. NewSQL-systemer som VoltDB passer når man trenger både skalerbarhet og ACID-transaksjoner, og et lakehouse når samme data skal brukes til både BI og maskinlæring."
+    },
+    {
+      "id": "co4033-ls2-05",
+      "type": "langsvar",
+      "kapittel": 2,
+      "sporsmal": "Hva er big data-analyse? Gi eksempler.",
+      "momenter": [
+        "Prosess for å undersøke store, komplekse og varierte datasett",
+        "Avdekke mønstre, korrelasjoner, trender og innsikt",
+        "Omfatter innsamling, lagring, behandling, analyse og visualisering",
+        "Krever distribuerte og parallelle verktøy",
+        "Eksempler: kundeatferd, forsyningskjede, svindel, anbefalinger"
+      ],
+      "modellsvar": "Big data-analyse er prosessen med å samle inn, lagre, behandle og analysere svært store, komplekse og varierte datasett for å avdekke mønstre, korrelasjoner, trender og innsikt som ellers ville vært skjult. Fordi dataene er for store eller kommer for raskt for én maskin, brukes distribuerte og parallelle verktøy som Hadoop og Spark. Prosessen går fra datakilder via lagring og forbehandling til analyse (deskriptiv, diagnostisk, prediktiv, preskriptiv) og visualisering som støtter beslutninger. Eksempler er å forutsi kundeatferd i netthandel, optimalisere forsyningskjeder, oppdage svindel i sanntid og gi personlige anbefalinger."
+    },
+    {
+      "id": "co4033-ls2-06",
+      "type": "langsvar",
+      "kapittel": 2,
+      "sporsmal": "Hva er forskjellen på business analytics og big data-analyse? Gi eksempler.",
+      "momenter": [
+        "Business analytics: data og modeller brukt til forretningsbeslutninger, også på vanlige datamengder",
+        "Big data-analyse: når volum, hastighet eller variasjon krever distribuerte verktøy",
+        "Overlapp: big data-analyse kan være en del av business analytics",
+        "Eksempel på hver"
+      ],
+      "modellsvar": "Business analytics er et bredere begrep for å bruke data, statistikk og modeller til forretningsbeslutninger, ofte på strukturerte data i et datavarehus eller et regneark, for eksempel kvartalsvis salgsanalyse per region. Big data-analyse er analyse der dataenes volum, hastighet eller variasjon gjør at tradisjonelle verktøy ikke strekker til, slik at man trenger distribuert lagring og behandling, for eksempel sanntidsanalyse av millioner av klikk og GPS-ping. De overlapper: big data-analyse kan være en del av business analytics når en virksomhet bruker slike data til beslutninger. Lysbildene stiller spørsmålet uten å gi en fasit, så dette er en tolkning."
+    },
+    {
+      "id": "co4033-ls2-07",
+      "type": "langsvar",
+      "kapittel": 2,
+      "sporsmal": "Beskriv hvordan du vurderer problemene knyttet til big data i prosjektet ditt.",
+      "momenter": [
+        "De fem vurderingsspørsmålene: tidkrevende, innsats, spesialist, moderne teknologi, innovative metoder",
+        "Knytt hvert spørsmål til konkrete trekk ved prosjektets data",
+        "Hvilke V-er gjør problemet til et big data-problem",
+        "Konklusjon: hvilken teknologi og metode som trengs"
+      ],
+      "modellsvar": "Lysbildene gir fem spørsmål for å vurdere om et problem er et reelt big data-problem: Er det tidkrevende? Krever det mye innsats? Trengs spesialister? Trengs moderne teknologi? Trengs innovative metoder? I et prosjekt som analyserer GPS-data fra bysykler, er svaret ja på flere: behandlingen er tidkrevende fordi det kommer millioner av punkter per dag (volume, velocity), det krever spesialister i strømbehandling, og det trengs moderne teknologi som Kafka og Spark Streaming. Metoden er også ny for gruppen, med tidsvinduer og uteliggerfiltrering. Svaret begrunner valget av distribuerte verktøy framfor en vanlig database. Bytt eksempelet med ditt eget prosjekt."
     },
     {
       "id": "co4033-k3-001",
@@ -2471,7 +2989,7 @@
         "Nettverkskommunikasjonen under synkronisering av parametere mellom nodene"
       ],
       "fasit": 3,
-      "forklaring": "Dette er gjesteforelesningens kontrolloppgave; fasiten der er B.\n\nKilde: Gjesteforelesning 8.–15.9, emne 10."
+      "forklaring": "Når modellen trenes på mange noder, må parameterne synkroniseres over nettverket etter hvert steg. Den kommunikasjonen blir flaskehalsen, ikke selve regnestykkene. Oppgaven er hentet fra gjesteforelesningen; der står riktig svar som alternativ B, men rekkefølgen er en annen her.\n\nKilde: Gjesteforelesning 8.–15.9, emne 10."
     },
     {
       "id": "co4033-k3-056",
