@@ -1,0 +1,272 @@
+{
+  "semester": "HK261 – høsten 2026",
+  "eksamensperiode": { "fra": "2026-12-14", "til": "2027-01-03" },
+
+  "frister": [
+    {
+      "id": "nw-a1",
+      "fag": "co3093",
+      "type": "innlevering",
+      "dato": "2026-11-17",
+      "tid": "23:59",
+      "tittel": "Assignment 1: UDP-basert samarbeidsapp",
+      "detaljer": "Kildekode, README og teknisk rapport (arkitektur, protokollspesifikasjon, sekvensdiagram, refleksjon). Alene eller i par.",
+      "merknad": "Oppgaveteksten sier «søndag 17. november», men 17. november er en tirsdag. Avklar med faglærer."
+    },
+    {
+      "id": "nw-a2",
+      "fag": "co3093",
+      "type": "innlevering",
+      "dato": "2026-11-17",
+      "tid": "23:59",
+      "tittel": "Assignment 2: bedriftsnettverk for HQ, Hanoi og Da Nang",
+      "detaljer": "Teknisk rapport, konfigurasjonsfiler og automatiseringsskript, pluss 15 minutters live-demo.",
+      "merknad": "Samme datoforbehold som Assignment 1."
+    },
+    {
+      "id": "bd-pres",
+      "fag": "co4033",
+      "type": "innlevering",
+      "dato": null,
+      "anslag": "en tirsdag, ikke satt",
+      "tittel": "Presentasjon i klassen",
+      "detaljer": "Slides lastes opp mandag morgen før presentasjonen."
+    },
+    {
+      "id": "bd-midt",
+      "fag": "co4033",
+      "type": "innlevering",
+      "dato": null,
+      "anslag": "uke 46–49",
+      "tittel": "Muntlig midtveis (15 %)"
+    },
+    {
+      "id": "kultur",
+      "fag": null,
+      "type": "hendelse",
+      "dato": "2026-11-24",
+      "tittel": "Vietnam Culture Day, fri",
+      "detaljer": "Faller på en tirsdag. Sjekk om Big Data- og Cryptography-timene flyttes."
+    },
+    {
+      "id": "web-cc02",
+      "fag": "co3049",
+      "type": "innlevering",
+      "dato": "2026-12-02",
+      "tid": "23:59",
+      "tittel": "Personal Assignment (klasse CC02)",
+      "detaljer": "Individuell nettside. Gjelder bare hvis du er i CC02."
+    },
+    {
+      "id": "web-cc01",
+      "fag": "co3049",
+      "type": "innlevering",
+      "dato": "2026-12-06",
+      "tid": "23:59",
+      "tittel": "Personal Assignment (klasse CC01)",
+      "detaljer": "Individuell nettside. Gjelder bare hvis du er i CC01."
+    },
+    {
+      "id": "cr-mini",
+      "fag": "co3069",
+      "type": "innlevering",
+      "dato": null,
+      "anslag": "uke 49–50",
+      "tittel": "Miniprosjekt",
+      "detaljer": "Fristen er ikke funnet ennå. Sjekk LMS."
+    },
+    {
+      "id": "ds-mini",
+      "fag": "co3071",
+      "type": "innlevering",
+      "dato": "2026-12-12",
+      "tittel": "Miniprosjekt: slides, sluttrapport og kildekode",
+      "detaljer": "30 % av karakteren. Må være levert for å få ta eksamen."
+    },
+    {
+      "id": "eksamensstart",
+      "fag": null,
+      "type": "eksamen",
+      "dato": "2026-12-14",
+      "tittel": "Eksamensperioden starter",
+      "detaljer": "Varer til 3. januar. Sjekk «Lịch thi» i MyBK for egne datoer."
+    },
+    {
+      "id": "bd-slutt",
+      "fag": "co4033",
+      "type": "innlevering",
+      "dato": "2026-12-20",
+      "tid": "23:00",
+      "tittel": "Endelig innlevering av gruppeprosjektet"
+    }
+  ],
+
+  "uker": [
+    {
+      "uke": 43, "fra": "2026-10-19", "til": "2026-10-25", "okt": 7,
+      "labber": "Tor: Distributed og Cryptography · Fre: Networks",
+      "tema": {
+        "co3049": "PHP",
+        "co4033": "Kap. 4: Business Intelligence-systemer",
+        "co3069": "IP-sikkerhet (IPsec, IKE)",
+        "co3071": "Kap. 6: Koordinering og enighet",
+        "co3093": "Kap. 4: Nettverkslaget, IP"
+      },
+      "gjoremal": [
+        { "fag": "co3093", "tekst": "A2: logisk nettverksdiagram og IP-adresseplan ferdig (milepæl uke 1)" },
+        { "fag": "co3093", "tekst": "A2: VLAN, LACP, STP, HSRP og DHCP konfigurert (milepæl uke 2)" },
+        { "fag": "co3093", "tekst": "A1: protokolldesign dokumentert og TCP-handshake virker (steg 1–2)" },
+        { "fag": "co3049", "tekst": "Sjekk om du er i klasse CC01 eller CC02, og les Personal Assignment" },
+        { "fag": "co3069", "tekst": "Finn prosjektinfo og frist i LMS" },
+        { "fag": "co4033", "tekst": "Finn ut hvilken tirsdag gruppen presenterer" },
+        { "fag": null, "tekst": "Møt på tre labber (torsdag og fredag)" }
+      ]
+    },
+    {
+      "uke": 44, "fra": "2026-10-26", "til": "2026-11-01", "okt": 8,
+      "labber": "Man: Web",
+      "tema": {
+        "co3049": "HTML-skjemaer",
+        "co4033": "Kap. 5: Big data som støtte for forretning",
+        "co3069": "Brannmurer",
+        "co3071": "Kap. 7: Transaksjoner og samtidighetskontroll",
+        "co3093": "Kap. 4: Rutingalgoritmer"
+      },
+      "gjoremal": [
+        { "fag": "co3093", "tekst": "A2: OSPF på alle tre lokasjoner, full intern nåbarhet (milepæl uke 3)" },
+        { "fag": "co3093", "tekst": "A1: innlogging med brukeroversikt og flertrådet server (steg 3–4)" },
+        { "fag": "co3049", "tekst": "Personal Assignment: mappestruktur på plass, HTML/CSS-sider påbegynt" },
+        { "fag": "co3049", "tekst": "Web-lab mandag 26. oktober" }
+      ]
+    },
+    {
+      "uke": 45, "fra": "2026-11-02", "til": "2026-11-08", "okt": 9,
+      "labber": "Tor: Distributed og Cryptography · Fre: Networks",
+      "tema": {
+        "co3049": "Databaser og DBMS",
+        "co4033": "Kap. 5: Casestudier",
+        "co3069": "Skadevare (virus, ormer, mottiltak)",
+        "co3071": "Kap. 7: Distribuerte transaksjoner, vranglås",
+        "co3093": "Kap. 4: Ruting på internett"
+      },
+      "gjoremal": [
+        { "fag": "co3093", "tekst": "A2: BGP/IPsec mellom lokasjonene, NAT og ACL-er (milepæl uke 4)" },
+        { "fag": "co3093", "tekst": "A1: meldingsruting og pålitelig filoverføring over UDP (steg 5–6)" },
+        { "fag": "co3071", "tekst": "Miniprosjekt: kom i gang med implementasjonen" },
+        { "fag": null, "tekst": "Møt på tre labber (torsdag og fredag)" }
+      ]
+    },
+    {
+      "uke": 46, "fra": "2026-11-09", "til": "2026-11-15", "okt": 10,
+      "labber": "Ingen labber",
+      "tema": {
+        "co3049": "PHP og MySQL",
+        "co4033": "Gruppeprosjekt: rapporter i klassen",
+        "co3069": "E-postsikkerhet (PGP, S/MIME)",
+        "co3071": "Kap. 8: Replikering og feiltoleranse",
+        "co3093": "Kap. 5: Linklaget og LAN"
+      },
+      "gjoremal": [
+        { "fag": "co3093", "tekst": "A2: QoS og automatiseringsskript testet (milepæl uke 5)" },
+        { "fag": "co3093", "tekst": "A1: feilhåndtering, kryptering og nettleser-UI (steg 7–9)" },
+        { "fag": "co3093", "tekst": "Skriv begge rapportene" },
+        { "fag": "co3093", "tekst": "Avklar om fristen er søndag 15. eller tirsdag 17. november" }
+      ]
+    },
+    {
+      "uke": 47, "fra": "2026-11-16", "til": "2026-11-22", "okt": 11,
+      "labber": "Man: Web · Tor: Distributed og Cryptography · Fre: Networks (siste)",
+      "tema": {
+        "co3049": "jQuery, JSON, XML, AJAX",
+        "co4033": "Gruppepresentasjoner",
+        "co3069": "Trådløs sikkerhet (802.11i)",
+        "co3071": "Kap. 9: Synkron og asynkron databehandling",
+        "co3093": "Kap. 5: Ethernet og svitsjer"
+      },
+      "gjoremal": [
+        { "fag": "co3093", "tekst": "Lever A1 og A2 senest tirsdag 17. november kl. 23:59" },
+        { "fag": "co3093", "tekst": "Øv på demoen: ende-til-ende-forbindelse, failover og automatiseringsskript" },
+        { "fag": "co4033", "tekst": "Presentasjonsslides klare til mandag morgen før din tirsdag" },
+        { "fag": null, "tekst": "Møt på fire labber" }
+      ]
+    },
+    {
+      "uke": 48, "fra": "2026-11-23", "til": "2026-11-29", "okt": 12,
+      "labber": "Tir 24. nov: Vietnam Culture Day (fri)",
+      "tema": {
+        "co3049": "Cookies og sessions",
+        "co4033": "Gruppepresentasjoner",
+        "co3069": "Vanlige angrep",
+        "co3071": "Kap. 10: Distribuert maskinlæring",
+        "co3093": "Kap. 6: Trådløse og mobile nett"
+      },
+      "gjoremal": [
+        { "fag": "co3049", "tekst": "Personal Assignment: PHP/MySQL-backend og innlogging med sessions" },
+        { "fag": "co3071", "tekst": "Miniprosjekt: kjernefunksjonalitet ferdig" },
+        { "fag": "co3069", "tekst": "Utkast av miniprosjektet" },
+        { "fag": null, "tekst": "Sjekk om timene 24. november flyttes" }
+      ]
+    },
+    {
+      "uke": 49, "fra": "2026-11-30", "til": "2026-12-06", "okt": 13,
+      "labber": "Tor 3. des: Distributed og Cryptography (siste)",
+      "tema": {
+        "co3049": "SEO og websikkerhet",
+        "co4033": "Oppsummering",
+        "co3069": "Sky- og IoT-sikkerhet",
+        "co3071": "Kap. 11: Federert læring og swarm learning",
+        "co3093": "Kap. 8: Nettverkssikkerhet"
+      },
+      "gjoremal": [
+        { "fag": "co3049", "tekst": "Lever Personal Assignment: 2. des (CC02) eller 6. des (CC01)" },
+        { "fag": "co3069", "tekst": "Miniprosjektet ferdigstilt" },
+        { "fag": "co3071", "tekst": "Begynn på sluttrapport og slides" },
+        { "fag": null, "tekst": "Siste labber torsdag" }
+      ]
+    },
+    {
+      "uke": 50, "fra": "2026-12-07", "til": "2026-12-13", "okt": 14,
+      "labber": "Man 7. des: Web (siste)",
+      "tema": {
+        "co3049": "Publisering og repetisjon",
+        "co4033": "Repetisjon",
+        "co3069": "Repetisjon",
+        "co3071": "Kap. 12: Repetisjon",
+        "co3093": "Repetisjon og spørsmål"
+      },
+      "gjoremal": [
+        { "fag": "co3071", "tekst": "Lever miniprosjektet lørdag 12. desember" },
+        { "fag": null, "tekst": "Sjekk eksamensplanen (Lịch thi) i MyBK" },
+        { "fag": "co4033", "tekst": "Start på endelig innlevering" }
+      ]
+    },
+    {
+      "uke": 51, "fra": "2026-12-14", "til": "2026-12-20", "okt": null,
+      "labber": "Eksamensperioden starter",
+      "tema": {},
+      "gjoremal": [
+        { "fag": "co4033", "tekst": "Lever endelig innlevering søndag 20. desember kl. 23:00" },
+        { "fag": null, "tekst": "Repeter i den rekkefølgen eksamenene kommer" },
+        { "fag": null, "tekst": "Prioriter Networks (60 % eksamen) og Cryptography (50 %)" }
+      ]
+    },
+    {
+      "uke": 52, "fra": "2026-12-21", "til": "2026-12-27", "okt": null,
+      "labber": "Eksamensperiode",
+      "tema": {},
+      "gjoremal": [
+        { "fag": "co4033", "tekst": "Øv på å forklare MapReduce, Spark og BI skriftlig" },
+        { "fag": null, "tekst": "Distributed og Web: øv på både flervalg og skriftlige svar" }
+      ]
+    },
+    {
+      "uke": 53, "fra": "2026-12-28", "til": "2027-01-03", "okt": null,
+      "labber": "Siste eksamensuke",
+      "tema": {},
+      "gjoremal": [
+        { "fag": null, "tekst": "Siste eksamener" },
+        { "fag": null, "tekst": "Be om transcript til Østfold når karakterene er klare" }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,7 @@ Bygget uten rammeverk og uten byggesteg: ren HTML, CSS og JavaScript. Alt innhol
 - Filtrering på kapittel, eller alle kapitler blandet
 - Valgfri øktlengde, med tilfeldig trekning fra utvalget
 - Sammendrag per kapittel, med lenke rett til å øve på samme kapittel
+- Frister og ukeplan for semesteret, med avkrysning av det som er gjort
 - Lys og mørk modus etter systeminnstillingen
 
 ## Kjøre lokalt
@@ -32,14 +33,17 @@ Gå så til `http://localhost:8000`. Live Server i VS Code fungerer like godt.
 ├── index.html          oversikt over fagene
 ├── ove.html            øvingsøkt
 ├── les.html            sammendrag
+├── plan.html           frister og ukeplan
 ├── css/
 │   └── style.css
 ├── js/
 │   ├── index.js
 │   ├── ove.js
-│   └── les.js
+│   ├── les.js
+│   └── plan.js
 └── data/
     ├── fag.json                 registeret over fagene
+    ├── plan.json                frister og ukeplan
     ├── <fag>.json               spørsmålene for ett fag
     └── <fag>-sammendrag.json    sammendragene for ett fag
 ```
@@ -116,6 +120,38 @@ Hvert kapittel er en liste med linjer. Prefikser styrer formatet:
 ```
 
 Filen er valgfri. Mangler den, viser `les.html` kapitlene som «ikke skrevet», og øvingen fungerer som før.
+
+### `data/plan.json`
+
+Frister og ukeplan. `fag` er en id fra `fag.json`, eller `null` for ting som gjelder alle fag. Datoer skrives `ÅÅÅÅ-MM-DD`.
+
+```json
+{
+  "frister": [
+    {
+      "id": "nw-a1",
+      "fag": "co3093",
+      "type": "innlevering",
+      "dato": "2026-11-17",
+      "tid": "23:59",
+      "tittel": "Assignment 1",
+      "detaljer": "valgfritt",
+      "merknad": "valgfritt, vises som advarsel"
+    },
+    { "id": "cr-mini", "fag": "co3069", "type": "innlevering", "dato": null, "anslag": "uke 49–50", "tittel": "Miniprosjekt" }
+  ],
+  "uker": [
+    {
+      "uke": 43, "fra": "2026-10-19", "til": "2026-10-25", "okt": 7,
+      "labber": "Tor: Distributed og Cryptography",
+      "tema": { "co3049": "PHP" },
+      "gjoremal": [{ "fag": "co3093", "tekst": "Noe som bør være gjort" }]
+    }
+  ]
+}
+```
+
+`type` er `innlevering`, `hendelse` eller `eksamen`. Bare innleveringer kan krysses av som levert. En frist uten dato vises nederst med `anslag`. Avkryssingene lagres i nettleseren og følger ikke med til andre enheter. `id`-en til en frist og rekkefølgen på gjøremålene i en uke er det avkryssingene henger på, så endrer du dem, mister du avkryssingen for akkurat det punktet.
 
 ## Legge til et fag
 

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frister og ukeplan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <p class="tilbake"><a href="index.html">Alle fag</a></p>
+    <h1>Frister og ukeplan</h1>
+    <p id="status">Henter planen &hellip;</p>
+  </header>
+
+  <main>
+
+    <section id="frister" hidden>
+      <h2 class="seksjonstittel">Frister</h2>
+      <ul class="fristliste"></ul>
+      <p class="knapperad">
+        <button type="button" id="visPasserte" class="sekundaer">Vis passerte frister</button>
+      </p>
+    </section>
+
+    <section id="uker" hidden>
+      <h2 class="seksjonstittel">Ukeplan</h2>
+      <div class="ukeliste"></div>
+    </section>
+
+    <p id="feil" class="feil" hidden></p>
+
+  </main>
+
+  <script src="js/plan.js"></script>
+
+</body>
+</html>

@@ -675,3 +675,290 @@ a.rad {
   padding-top: 2rem;
   border-top: 1px solid var(--linje);
 }
+
+/* ---------------------------------------------------------------
+   Frister og ukeplan (plan.html)
+   --------------------------------------------------------------- */
+
+.snarvei {
+  margin: 0.9rem 0 0;
+  font-size: 0.95rem;
+}
+
+.snarvei a {
+  color: var(--merke);
+  text-underline-offset: 3px;
+}
+
+.seksjonstittel {
+  margin: 0 0 1rem;
+  color: var(--dempet);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+#uker {
+  margin-top: 3rem;
+}
+
+/* --- Fristliste ---------------------------------------------- */
+
+.fristliste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--linje);
+}
+
+.frist {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr auto;
+  column-gap: 1rem;
+  align-items: start;
+  padding: 0.9rem 0.85rem;
+  border-bottom: 1px solid var(--linje);
+  box-shadow: inset 3px 0 0 transparent;
+}
+
+.frist.snart {
+  box-shadow: inset 3px 0 0 var(--varsel);
+}
+
+.frist.hendelse,
+.frist.eksamen {
+  background: var(--flate);
+}
+
+.frist.passert,
+.frist.levert {
+  opacity: 0.55;
+}
+
+.frist.levert .fristtittel {
+  text-decoration: line-through;
+  text-decoration-color: var(--merke);
+}
+
+.fristdato {
+  display: grid;
+  color: var(--dempet);
+  font-size: 0.8rem;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.dagnr {
+  color: var(--blekk);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.dagnr.usikker {
+  color: var(--dempet);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+
+.fristinnhold {
+  min-width: 0;
+}
+
+.fristtittel {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.fristkode {
+  color: var(--dempet);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.fristdetaljer {
+  margin: 0.25rem 0 0;
+  color: var(--dempet);
+  font-size: 0.9rem;
+}
+
+.fristmerknad {
+  margin: 0.35rem 0 0;
+  color: var(--varsel);
+  font-size: 0.875rem;
+}
+
+.igjen {
+  margin: 0;
+  color: var(--dempet);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.frist.snart .igjen {
+  color: var(--varsel);
+}
+
+.avkrysning {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.35rem 0;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.avkrysning input {
+  margin: 0.35rem 0 0;
+  accent-color: var(--merke);
+  flex: none;
+}
+
+.fristinnhold .avkrysning {
+  margin-top: 0.4rem;
+  padding: 0;
+  color: var(--dempet);
+  font-size: 0.85rem;
+}
+
+.avkrysning:has(input:checked) span {
+  color: var(--dempet);
+  text-decoration: line-through;
+}
+
+.fristinnhold .avkrysning:has(input:checked) span {
+  text-decoration: none;
+}
+
+/* --- Ukeplan ------------------------------------------------- */
+
+.ukeliste {
+  border-top: 1px solid var(--linje);
+}
+
+.uke {
+  margin: 0;
+  border-bottom: 1px solid var(--linje);
+  box-shadow: inset 3px 0 0 transparent;
+  font-size: 1rem;
+}
+
+.uke.denne {
+  box-shadow: inset 3px 0 0 var(--merke);
+  background: var(--flate);
+}
+
+.uke.ferdig:not([open]) {
+  opacity: 0.55;
+}
+
+.uke summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding: 0.85rem;
+  color: var(--blekk);
+  list-style: none;
+}
+
+.uke summary::-webkit-details-marker {
+  display: none;
+}
+
+.uke summary:hover {
+  background: var(--flate);
+}
+
+.uke summary:focus-visible {
+  outline: 2px solid var(--merke);
+  outline-offset: -2px;
+}
+
+.ukenavn {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+}
+
+.dennemerke {
+  margin-left: 0.4rem;
+  color: var(--merke);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+.ukedatoer {
+  color: var(--dempet);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ukefremdrift {
+  margin-left: auto;
+  color: var(--dempet);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.uke.alt-gjort .ukefremdrift {
+  color: var(--merke);
+}
+
+.ukeinnhold {
+  padding: 0 0.85rem 1.25rem;
+}
+
+.ukelabber {
+  margin: 0 0 0.5rem;
+  padding-left: 0;
+  border-left: 0;
+  color: var(--dempet);
+  font-size: 0.875rem;
+}
+
+.ukeundertittel {
+  margin: 1.1rem 0 0.4rem;
+  color: var(--dempet);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.temaliste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.temaliste li {
+  padding: 0.2rem 0;
+}
+
+@media (max-width: 30rem) {
+  .frist {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.3rem;
+  }
+
+  .fristdato {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+  }
+
+  .igjen {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .fristinnhold {
+    grid-column: 1 / -1;
+  }
+}
